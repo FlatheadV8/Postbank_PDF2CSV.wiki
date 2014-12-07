@@ -26,6 +26,6 @@ Die CSV-Datei kann nur dann ins QIF-Format umgewandelt werden, wenn die Datei "p
 Das liegt daran, das der Verwendungszweck (Buchungsinformationen) eine undefinierte Anzahl an Trennzeichen (Semikolon) enthält. Um diese trotzdem sinnvoll verarbeiten zu können, müssen diese Informationen am Ende stehen, bei der Postbank-Spaltenreihenfolge stehen diese Infos aber zwischen drin.
 
 Zu GnuCache finden Sie hier weitere Infos:
-[Bedienung]( http://wiki.gnucash.org/wiki/De/Bedienung)
-[Handbuch]( http://www.gnucash.org/docs/v2.4/de_DE/gnucash-guide/basics-entry1.html)
+[Bedienung]( http://wiki.gnucash.org/wiki/De/Bedienung),
+[Handbuch]( http://www.gnucash.org/docs/v2.4/de_DE/gnucash-guide/basics-entry1.html),
 [Projekte](http://wiki.gnucash.org/wiki/De/Projekte)
