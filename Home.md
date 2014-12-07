@@ -5,15 +5,19 @@ Die PDF-Dateien werden erst in eine reine Textdatei umgewandelt und dann erst, d
 Angewendet wird werden diese Skripte wie folgt.
 
 auspacken:
+    
     ~/tar xvzf Postbank_PDF2CSV-1.1.0.tar.gz
 
 nur eine PDF-Datei ins CSV-Format umwandeln:
+    
     ~/Postbank_PDF2CSV-1.1.0/postbank_pdf2csv.sh PB_KAZ_KtoNr_0903464503_09-01-2014_0333.pdf
 
 mehrere PDF-Dateien ins CSV-Format umwandeln:
+    
     ~/Postbank_PDF2CSV-1.1.0/postbank_pdf2csv.sh PB_KAZ_KtoNr_0903464503_09-01-2014_0333.pdf PB_KAZ_KtoNr_0903464503_01-02-2014_0352.pdf
 
 die erzeugte CSV-Datei in eine QIF-Datei für GnuCache umwandeln:
+    
     ~/Postbank_PDF2CSV-1.1.0/postbank_pdf2qif.sh postbank.csv
 
 Achtung, wichtig!
