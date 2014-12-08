@@ -11,6 +11,7 @@ Angewendet wird werden diese Skripte wie folgt.
 **nur eine PDF-Datei ins CSV-Format umwandeln:**
     
     ~/Postbank_PDF2CSV-1.1.0/postbank_pdf2csv.sh PB_KAZ_KtoNr_0903464503_09-01-2014_0333.pdf
+    libreoffice --calc postbank.csv
 
 **mehrere PDF-Dateien ins CSV-Format umwandeln:**
     
