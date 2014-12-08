@@ -21,6 +21,7 @@ Angewendet wird werden diese Skripte wie folgt.
 **die erzeugte CSV-Datei in eine QIF-Datei für GnuCache umwandeln:**
     
     ~/Postbank_PDF2CSV-1.1.0/postbank_pdf2qif.sh postbank.csv
+    ls -lha postbank.qif
 
 **Achtung, wichtig!**
 Die CSV-Datei kann nur dann ins QIF-Format umgewandelt werden, wenn die Datei "postbank_pdf2csv.sh" unverändert ist und die CSV-Datei in der Spaltenreihenfolge der 1822direkt vorliegt!
