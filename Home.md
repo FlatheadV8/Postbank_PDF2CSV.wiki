@@ -20,7 +20,7 @@ Angewendet wird werden diese Skripte wie folgt.
 
 **die erzeugte CSV-Datei in eine QIF-Datei für GnuCache umwandeln:**
     
-    ~/Postbank_PDF2CSV-1.1.0/postbank_pdf2qif.sh postbank.csv
+    ~/Postbank_PDF2CSV-1.1.0/postbank_csv2qif.sh postbank.csv
     ls -lha postbank.qif
 
 **Achtung, wichtig!**
