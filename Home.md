@@ -8,6 +8,14 @@ In den Dateinamen der PDF-Dateien dürfen keine Leezeichen, Umlaute, Sonderzeich
 
 --------------------------------------------------------------------------------
 
+Ich habe bei mir einen Kontoauszug gefunden, von dem eine CSV-Datei erzeugt wird, in der der Betrag ganz links in der Datum-Spalte steht.
+Das ist kein Fehler in meinem Skript!
+Die falsche Spaltenangabe steht bereits in der von "Ghostscript 9.10" exportierten XML-Datei drin.
+
+Da muss man eben von Hand nacharbeiten.   :-(
+
+--------------------------------------------------------------------------------
+
 beispielsweise könnte man das so machen,
 als erstes die neueste Version saugen:
     
