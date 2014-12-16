@@ -1,30 +1,44 @@
 # Welcome to the Postbank_PDF2CSV wiki!
 
-Die PDF-Dateien werden erst in eine reine Textdatei umgewandelt und dann erst, durch verschiedene Vorgehensweisen, in eine CSV-Datei.
+Postbank_PDF2CSV
+================
 
-Angewendet wird werden diese Skripte wie folgt.
+Leider kann man im Onlineportal der Postbank (und auch per EBICS) seine Umsätze nur für die letzten 100 Tage als CSV runter runterladen.  Braucht man mehr in einem elektronisch verarbeitbaren Format, dann muss man auf die Kontoauszüge zurückgreifen, die aber leider nur im nicht bearbeitbaren PDF-Format vorliegen.  Um diese ins Text-Format und dann ins CSV-Format umzuwandeln, damit man sie in einer Tabellenkalkulation aufarbeiten kann, habe ich die folgenden beiden Skripte geschrieben, die beide zusammen hierfür benötigt werden.
 
-**auspacken:**
+Beide Dateien müssen im selben Verzeichnis liegen (z.B.: ~/bin/)!
+
+In den Dateinamen der PDF-Dateien dürfen keine Leezeichen, Umlaute, Sonderzeichen, Klammern o.ä. sein!
+
+--------------------------------------------------------------------------------
+
+beispielsweise könnte man das so machen,
+als erstes die neueste Version saugen:
     
-    ~/tar xvzf Postbank_PDF2CSV-1.1.0.tar.gz
+    wget https://github.com/FlatheadV8/Postbank_PDF2CSV/archive/1.2.0.tar.gz
 
-**nur eine PDF-Datei ins CSV-Format umwandeln:**
+dann entpacken:
     
-    ~/Postbank_PDF2CSV-1.1.0/postbank_pdf2csv.sh PB_KAZ_KtoNr_0903464503_09-01-2014_0333.pdf
-    libreoffice --calc postbank.csv
+    tar xzvf 1.2.0.tar.gz
 
-**mehrere PDF-Dateien ins CSV-Format umwandeln:**
+den Kontoauszug aus dem PDF-Format ins CSV-Format umwandeln:
     
-    ~/Postbank_PDF2CSV-1.1.0/postbank_pdf2csv.sh PB_KAZ_KtoNr_0903464503_09-01-2014_0333.pdf PB_KAZ_KtoNr_0903464503_01-02-2014_0352.pdf
-    libreoffice --calc postbank.csv
-
-**die erzeugte CSV-Datei in eine QIF-Datei für GnuCache umwandeln:**
+    Postbank_PDF2CSV-1.2.0/postbank_pdf2csv.sh PB_KAZ_KtoNr_0903464503_11-11-2014_0437.pdf
     
-    ~/Postbank_PDF2CSV-1.1.0/postbank_csv2qif.sh postbank.csv
-    ls -lha postbank.qif
+    das kann jetzt ein paar Minuten dauern ...
+    
+    -rw-r--r-- 1 manfred manfred 2,2K Dez 16 03:33 PB_KAZ_KtoNr_0903464503_11-11-2014_0437.csv
+    
+    libreoffice --calc PB_KAZ_KtoNr_0903464503_11-11-2014_0437.csv
 
-**Achtung, wichtig!**
-Die CSV-Datei kann nur dann ins QIF-Format umgewandelt werden, wenn die Datei "postbank_pdf2csv.sh" unverändert ist und die CSV-Datei in der Spaltenreihenfolge der 1822direkt vorliegt!
+evtl. die CSV-Datei ins QIF-Format umwandeln:
+    
+    Postbank_PDF2CSV-1.2.0/postbank_csv2qif.sh PB_KAZ_KtoNr_0903464503_11-11-2014_0437.csv 
+    -rw-r--r-- 1 manfred manfred 2,2K Dez 16 03:33 PB_KAZ_KtoNr_0903464503_11-11-2014_0437.qif
+
+Die Dateinamen dürfen keine Leerzeichen und keine Sonderzeichen (zum Beispiel Klammern) enthalten.
+
+Achtung, durch die vielen ineinander geschachtelten Schleifen, verursacht das Skript wärend seiner Laufzeit eine erhöhte Last und läuft relativ langsam.
+
 
 Das liegt daran, das der Verwendungszweck (Buchungsinformationen) eine undefinierte Anzahl an Trennzeichen (Semikolon) enthält. Um diese trotzdem sinnvoll verarbeiten zu können, müssen diese Informationen am Ende stehen, bei der Postbank-Spaltenreihenfolge stehen diese Infos aber zwischen drin.
 
