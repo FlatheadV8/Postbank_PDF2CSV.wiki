@@ -8,7 +8,7 @@ In den Dateinamen der PDF-Dateien dürfen keine Leezeichen, Umlaute, Sonderzeich
 
 --------------------------------------------------------------------------------
 
-Um die neuen Skripte für die Kontoauszüge, ab Februar 2014, übersetzten zu können, reicht es nicht das Paket "ghostscript" zu installieren, hierfür muss auch das Paket "pstotext" noch installiert werden!
+Um die neuen Skripte für die Kontoauszüge, ab Februar 2014, übersetzten zu können, reicht es nicht das Paket "ghostscript" zu installieren, hierfür müssen auch die Pakete "pstotext" und "poppler-utils" noch installiert werden!
 
 --------------------------------------------------------------------------------
 
